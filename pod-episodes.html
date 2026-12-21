@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opal | Podcast Episode</title>
+    <link rel="stylesheet" href="css/pod.episodes.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <section class="top-header">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="img/opal_nobg.png" alt="Opal logo">
+                <span>OPAL</span>
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="nav-menu" id="nav-menu">
+
+                <ul class="nav-links">
+                    <li><a href="book.html">BOOKS</a></li>
+                    <li><a href="article.html">ARTICLES</a></li>
+                    <li><a href="podcast.html">PODCAST</a></li>
+                </ul>
+
+                <!-- Social Icons -->
+                <div class="social-links">
+
+                    <a href="https://x.com/dominic_roy_09?s=11" target="_blank"" aria-label=" X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/dominic-roy-6bb9282a7/" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/dominic_roy.09/" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </nav>
+
+        </section>
+    </header>
+    <hr>
+
+    <!-- main section scripting is staring from here .-->
+
+    <main class="episode-layout">
+        <aside class="episode-media">
+            <div class="cover-wrap">
+                <img id="episode-image" alt="Podcast episode cover">
+                <div class="cover-brand">
+                    <span class="brand-name" id="cover-brand">osho</span>
+                    <span class="brand-subtitle">PODCAST</span>
+                </div>
+                <span class="cover-episode" id="cover-episode">EP 01</span>
+            </div>
+            <audio id="episode-audio" controls preload="metadata">
+                Your browser does not support audio.
+            </audio>
+        </aside>
+
+        <article class="episode-article">
+            <p class="episode-number" id="episode-number">EPISODE 01</p>
+            <h1 id="episode-title">KAN THORE KANKAR GHANE: OSHO AND HIS WAY OF THINKING</h1>
+            <div id="episode-content" class="article-content"></div>
+            <p id="not-found" class="not-found" hidden>Sorry, this episode could not be found.</p>
+        </article>
+    </main>
+
+    <!--latest episodes at the bottom script  -->
+
+    <section class="podcasts">
+        <div class="podcast-top">
+            <h1>latest episodes</h1>
+        </div>
+        <div class="podcast">
+            <div class="podcast-card" onclick="window.location.href='pod-episodes.html?id=1'">
+
+                <div class="podcast-image">
+
+                    <img src="img/pod-img/osho-1.jpg" alt="Oliver Johnson">
+
+                    <div class="overlay">
+
+                        <div class="overlay-top">
+                            <span class="pod-brand">Osho</span>
+                            <span class="type">PODCAST</span>
+                        </div>
+
+                        <div class="overlay-bottom">
+                            <span>EP 01</span>
+
+                            <button class="arrow">
+                                &rarr;
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="podcast-content">
+
+                    <h3>
+                        KAN THORE KANKAR GHANE
+                    </h3>
+
+                    <div class="meta">
+
+                        <span><strong>Date</strong> 15 December 2026</span>
+
+                        <span><strong>Duration</strong> 1:30 min</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="podcast-card" onclick="window.location.href='pod-episodes.html?id=5'">
+
+                <div class="podcast-image">
+
+                    <img src="img/pod-img/bedtime-astronomy2.jpg" alt="Oliver Johnson">
+
+                    <div class="overlay">
+
+                        <div class="overlay-top">
+                            <span class="pod-brand">Bedtime Astronomy</span>
+                            <span class="type">PODCAST</span>
+                        </div>
+
+                        <div class="overlay-bottom">
+                            <span>EP 01</span>
+
+                            <button class="arrow">
+                                &rarr;
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="podcast-content">
+
+                    <h3>
+                       The Devil Comet: A Fiery Visitor
+                    </h3>
+
+                    <div class="meta">
+
+                        <span><strong>Date</strong> 18 December 2026</span>
+
+                        <span><strong>Duration</strong> 0:16 min</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="podcast-card"  onclick="window.location.href='pod-episodes.html?id=9'">
+
+                <div class="podcast-image">
+
+                    <img src="img/pod-img/rocket-boy2.jpg" alt="Oliver Johnson">
+
+                    <div class="overlay">
+
+                        <div class="overlay-top">
+                            <span class="pod-brand">Rocket Boy</span>
+                            <span class="type">PODCAST</span>
+                        </div>
+
+                        <div class="overlay-bottom">
+                            <span>EP 01</span>
+
+                            <button class="arrow">
+                                &rarr;
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="podcast-content">
+
+                    <h3>
+                        A SPAC Odyssey: The business world
+                    </h3>
+
+                    <div class="meta">
+
+                        <span><strong>Date</strong> 19 December 2026</span>
+
+                        <span><strong>Duration</strong> 0:12 min</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section><br>
+
+
+    <!--footer section markup-->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer_left">
+                <div class="footer-left-top">
+                    <img src="img/opal_nobg.png" alt="fuck">
+                    <h2 class="brand">OPAL</h2>
+                </div>
+
+                <h1>
+                    Stories <br>for
+                    Humanity
+                </h1>
+
+            </div>
+
+
+            <div class="footer_middle">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="magazine.html">Magazine</a>
+                <a href="article.html">Article</a>
+                <a href="podcast.html">Podcast</a>
+                <a href="book.html">Book</a>
+
+            </div>
+
+
+            <div class="footer_right">
+
+                <h3>drop your article or query here!</h3>
+
+                <p>heyroy1971@gmail.com</p>
+
+                <div class="footer_socials">
+
+                    <a href="https://x.com/dominic_roy_09?s=11" target="_blank"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+
+                    <a href="https://www.linkedin.com/in/dominic-roy-6bb9282a7/" target="_blank"> <i
+                            class="fa-brands fa-linkedin"></i></a>
+
+                    <a href="https://www.instagram.com/dominic_roy.09?lqvp=OXE4NGFiOGpjN2Ju" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+
+            <p>Privacy Policy</p>
+
+            <p>Copyright © 2026 OPAL</p>
+
+        </div>
+
+    </footer>
+
+    <script src="javascript/data.js"></script>
+    <script src="javascript/menu.js"></script>
+    <script src="javascript/pod.js"></script>
+
+</body>
+
+</html>
