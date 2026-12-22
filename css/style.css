@@ -1,0 +1,1193 @@
+body {
+    margin: 0px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+@keyframes scroller {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+/*.....................header section styling .................................*/
+
+
+
+.header-top {
+    background-image: url('../img/feature-1024x683.png');
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-top-content {
+
+    padding: 10px;
+    margin: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    animation: appear 1s linear;
+
+}
+
+.header-top-content h1 {
+    color: white;
+    margin: 0px;
+    font-size: 3rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+@media (min-width:768px) {
+    .header-top-content h1 {
+        font-size: 5rem;
+    }
+
+    .header-top-content h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width:1024px) {
+    .header-top-content {
+        padding: 30px;
+    }
+
+    .header-top-content h1 {
+        font-size: 10rem;
+    }
+
+}
+
+.header-top-content h3 {
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0px;
+}
+
+.header-top-content button {
+    margin: 10px;
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    border: 2px solid #ffffff;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+    text-transform: uppercase;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+
+}
+
+/*...................................im here section ................*/
+
+
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    width: 80%;
+    padding: 40px;
+
+    background: rgba(10, 10, 10, 1);
+    color: white;
+
+    border: 1px solid #700000;
+    border-radius: 15px;
+
+    text-align: center;
+
+    /* Starting position */
+    transform: translate(-50%, -50%) scale(0.5);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease,
+        visibility 1s ease;
+}
+
+
+/* This class is added by JavaScript */
+
+.popup.show {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    visibility: visible;
+
+}
+
+
+.popup-icon {
+    font-size: 50px;
+    color: #8b0000;
+}
+
+.popup-icon img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.popup h1 {
+    font-size: 1.5rem;
+}
+
+
+.popup p {
+    color: #aaa;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+.popup-social a{
+    text-decoration: none;
+    color:white ;
+}
+.popup-social i {
+    margin: 10px;
+    cursor: pointer;
+}
+
+
+/* Close button */
+
+.closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    background: none;
+    border: none;
+
+    color: white;
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+@media (min-width:768px) {
+    .popup {
+        width: 90%;
+    }
+
+    .popup h1 {
+        font-size: 2.5rem;
+    }
+
+
+    .popup p {
+        width: 100%;
+        line-height: 2;
+
+    }
+
+    .popup-social i {
+        font-size: 2rem;
+    }
+
+}
+
+
+.menu {
+    background-color: rgb(255, 228, 228);
+    margin-top: 20px;
+    margin: 10px;
+}
+
+.menu nav ul {
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0px;
+}
+
+.menu nav ul li {
+    padding: 5px;
+}
+
+.menu nav ul li a {
+    text-decoration: none;
+    font-size: 0.7rem;
+    margin: 0px;
+    text-transform: uppercase;
+    color: black;
+}
+
+.menu nav ul li a:hover {
+    color: rgb(126, 126, 237);
+}
+
+
+@media (min-width:768px) {
+    .menu nav ul li a {
+        font-size: 1.2rem;
+    }
+
+    .menu nav ul li {
+        padding: 10px;
+    }
+}
+
+.tag-line {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 10px;
+    font-size: 2rem;
+}
+
+@media (min-width:600px) {
+    .tag-line {
+        margin-top: 30px;
+        margin-bottom: 0px;
+        font-size: 2.5rem;
+    }
+}
+
+@media (min-width:1200px) {
+    .tag-line {
+        margin-top: 40px;
+        margin-bottom: 0px;
+        font-size: 3rem;
+    }
+}
+
+/*.................................middle section styling ....................................*/
+
+.middle {
+    padding: 10px;
+}
+
+.card {
+    position: relative;
+    margin: 20px 10px;
+    animation: scroller linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.overflow-content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 10px;
+    width: auto;
+}
+
+.overflow-content h1 {
+    color: white;
+    text-transform: uppercase;
+    margin: 0px;
+
+}
+
+.overflow-content p {
+    color: white;
+    text-transform: uppercase;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+.overflow-content button {
+    margin: 0px;
+    padding: .55rem 1rem;
+    border-radius: 999px;
+    font-size: .55rem;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+    text-transform: uppercase;
+}
+
+
+
+@media (min-width:600px) {
+    .middle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .card {
+        width: 300px;
+    }
+}
+
+@media (min-width:768px) {
+    .card {
+        width: 350px;
+    }
+}
+
+@media (min-width:920px) {
+    .card {
+        width: 400px;
+
+    }
+
+    .card img {
+        height: 300px;
+    }
+}
+
+@media (min-width:1120px) {
+    .card {
+        width: 450px;
+    }
+
+    .card img {
+        height: 350px;
+    }
+}
+
+@media (min-width:1260px) {
+    .card {
+        width: 500px;
+    }
+
+    .card img {
+        height: 400px;
+    }
+}
+
+@media (min-width:1300px) {
+    .card {
+        width: 550px;
+    }
+}
+
+@media (min-width:1440px) {
+    .card {
+        width: 600px;
+    }
+}
+
+/*......................................podcasts section styling ...........................*/
+.podcasts {
+    text-transform: uppercase;
+    margin: 10px;
+}
+
+@media (max-width:600px) {
+    .podcasts {
+        margin-top: 30px;
+    }
+}
+
+@media (min-width:768px) {
+    .podcasts {
+        margin-left: 20px;
+        font-size: 3rem;
+    }
+}
+
+@media (min-width:1440px) {
+    .podcasts {
+        margin-left: 20px;
+        font-size: 4rem;
+    }
+}
+
+.pod-card {
+    margin: 10px;
+    animation: scroller linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+
+.podcast a {
+    text-decoration: none;
+    color: black;
+}
+
+.pod-card-image {
+    position: relative;
+}
+
+.pod-card-image img {
+    width: 100%;
+
+}
+
+.pod-overlay-top {
+
+    position: absolute;
+    top: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    padding: 1rem;
+
+}
+
+.pod-card-brand {
+    font-size: 2rem;
+    margin: 0px;
+    color: #f9f9f9;
+}
+
+.pod-overlay-top p {
+    margin: 0px;
+    color: rgb(254, 254, 254);
+}
+
+.pod-overlay-bottom {
+    position: absolute;
+    bottom: 0px;
+    padding: 1rem;
+    color: rgb(232, 222, 222);
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    align-items: center;
+}
+
+.pod-overlay-bottom .pod-arrow {
+    border: none;
+    background: transparent;
+    color: rgb(255, 253, 253);
+    transform: rotate(50deg);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.pod-overlay-bottom .pod-arrow:hover {
+    color: #5237ff;
+    transform: rotate(0deg);
+
+}
+
+.pod-card-heading {
+    text-align: center;
+    font-size: 1rem;
+    text-transform: uppercase;
+    flex: 1;
+
+}
+
+.pod-card-right {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pod-card-right-content {
+    display: flex;
+    align-items: center;
+}
+
+.pod-card-right-content h2 {
+    font-size: 0.8rem;
+    text-transform: capitalize;
+}
+
+.pod-card-right-content p {
+    font-size: 0.8rem;
+    margin-left: 10px;
+}
+
+.pod-card-arrow {
+    font-size: 0.8rem;
+    margin-left: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+}
+
+.pod-card-arrow:hover {
+    color: rgb(183, 105, 255);
+    font-size: 2.5rem;
+}
+
+
+.load-more {
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+/*...................responsive querry ..........................*/
+
+@media (min-width:600px) {
+    .pod-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 20px;
+    }
+
+    .pod-card-sn {
+        font-size: 0.5rem;
+        margin: 10px;
+    }
+
+    .pod-card-image img {
+        width: 100px;
+    }
+
+    .pod-overlay-top {
+        padding: 5px;
+    }
+
+    .pod-overlay-top h1 {
+        font-size: 1.2rem;
+    }
+
+    .pod-overlay-top p {
+        font-size: 0.6rem;
+    }
+
+    .pod-overlay-bottom {
+        padding: 5px;
+        margin: 0px;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .pod-overlay-bottom .pod-arrow {
+        font-size: 1rem;
+    }
+
+    .pod-card-heading {
+        font-size: 1.2rem;
+        margin-left: 10px;
+        text-align: start;
+    }
+
+    .pod-card-right {
+        width: auto;
+    }
+
+    .pod-card-right h2 {
+        margin-left: 5px;
+    }
+
+}
+
+@media (min-width:768px) {
+    .pod-card-right-content h2 {
+        font-size: 1rem;
+        margin-left: 20px;
+    }
+
+    .pod-card-arrow {
+        font-size: 2rem;
+    }
+
+    .pod-card-image img {
+        width: 150px;
+    }
+}
+
+@media (min-width:1024px) {
+    .pod-card-heading {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width:1250px) {
+    .pod-card-right-content h2 {
+        font-size: 1.2rem;
+        margin-left: 40px;
+    }
+
+    .pod-card-right-content p {
+        font-size: 1.2rem;
+        margin-left: 20px;
+    }
+}
+
+/*......................book section styling ..............................*/
+
+
+.book {
+    margin: 40px 10px;
+}
+
+.book-heading {
+    margin: 0 0 25px 10px;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+}
+
+
+/* ---------------- BOOK CARD CONTAINER ---------------- */
+
+.book-mid {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+
+/* ---------------- BOOK CARD ---------------- */
+
+.book-card {
+    width: 250px;
+    padding: 15px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+
+}
+
+
+/* ---------------- BOOK IMAGE ---------------- */
+
+.book-card img {
+    width: 100%;
+    height: 350px;
+}
+
+
+/* ---------------- BOOK CONTENT ---------------- */
+
+.book-card-middle {
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card-middle h1{
+     margin: 0 0 10px 0;
+
+    font-size: 1.5rem;
+    line-height: 1.1;
+
+    text-transform: uppercase;
+
+   
+    height: 55px;
+
+    overflow: hidden;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+     line-clamp: 4;
+}
+
+/* DESCRIPTION */
+
+.book-card-middle > p {
+    margin: 0;
+
+    font-size: 0.65rem;
+    line-height: 1.5;
+
+    text-transform: uppercase;
+    text-align: justify;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+     line-clamp: 4;
+    overflow: hidden;
+}
+
+
+
+.book-card-middle>p {
+    margin: 0;
+
+    width: 100%;
+
+    font-size: 0.65rem;
+    line-height: 1.5;
+
+    text-transform: uppercase;
+    text-align: justify;
+}
+
+
+/* ---------------- BUTTON AREA ---------------- */
+
+.book-card-btm {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.book-card-btm button {
+    padding: 0.55rem 1rem;
+
+    border: 1px solid #000;
+    border-radius: 999px;
+
+    background: #fff;
+    color: #000;
+
+    font-size: 0.55rem;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.book-card-btm button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 20px rgba(37, 99, 235, 0.18);
+}
+
+
+/* ---------------- EXPLORE ---------------- */
+
+.more-books {
+    display: flex;
+    justify-content: center;
+
+    margin: 30px 0;
+}
+
+.more-books h2 {
+    margin: 0;
+
+    font-size: 1rem;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+/*.......................pdf model..........................*/
+
+
+.pdf-modal {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+
+    background: rgba(5, 10, 20, 0.92);
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    z-index: 999999;
+}
+
+
+/* .................when JS adds active ........................*/
+
+.pdf-modal.active {
+    display: flex;
+}
+
+
+/* ---------------- PDF CONTAINER ---------------- */
+
+.pdf-container {
+    position: relative;
+
+    width: min(1100px, 95vw);
+    height: min(90vh, 900px);
+
+    background: #181818;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.6);
+}
+
+
+/* ---------------- PDF ---------------- */
+
+.pdf-viewer {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+
+    background: #fff;
+}
+
+
+/* ---------------- CLOSE BUTTON ---------------- */
+
+.close-btn {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+
+    font-size: 28px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+
+    transform: rotate(90deg);
+}
+
+/*...............................mobile ...........................*/
+
+
+@media (max-width: 600px) {
+
+    .book {
+        margin: 30px 10px;
+    }
+
+    .book-heading {
+        margin-left: 5px;
+        font-size: 2rem;
+    }
+
+    .book-card {
+        width: 100%;
+        max-width: 300px;
+       
+    }
+    .book-card-middle {
+        height:80px;
+    }
+
+    .book-card img {
+        height: 350px;
+    }
+
+    .pdf-modal {
+        padding: 10px;
+    }
+
+    .pdf-container {
+        width: 100%;
+        height: 95vh;
+
+        border-radius: 8px;
+    }
+
+    .close-btn {
+        top: 8px;
+        right: 8px;
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 24px;
+    }
+}
+
+
+
+ /*........................................  TABLET / DESKTOP............................*/
+
+
+@media (min-width: 600px) {
+
+    .book-heading {
+        font-size: 3rem;
+    }
+
+    .book-card {
+        width: 300px;
+    }
+    .book-mid{
+        gap: 20px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+
+    .book {
+        margin: 50px 20px;
+    }
+
+    .book-heading {
+        font-size: 4rem;
+    }
+
+    .book-card {
+        width: 320px;
+    }
+    .book-mid{
+        gap: 30px;
+    }
+}
+
+
+
+
+/*..................footer section styling ..................*/
+
+footer {
+
+    width: 100%;
+    background: #000000;
+    border: 1px solid #0d5964;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.footer-container {
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 70px 60px;
+
+    gap: 100px;
+
+}
+
+.footer_left img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer_left {
+    flex: 2;
+}
+
+.footer_left span {
+    margin-bottom: 30px;
+}
+
+.footer-left-top {
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+
+    color: rgb(202, 168, 255);
+    font-size: 20px;
+    display: block;
+    margin-left: 5px;
+}
+
+.footer_left h1 {
+    margin: 0px;
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+    line-height: 1.15;
+
+}
+
+.footer_middle {
+
+    flex: 1;
+}
+
+.footer_middle h3,
+.footer_right h3 {
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0px;
+    margin-bottom: 15px;
+}
+
+.footer_middle a {
+
+    display: block;
+
+    text-decoration: none;
+
+    color: #d5d5d5;
+
+    margin-bottom: 20px;
+
+    font-size: 24px;
+
+    transition: .3s;
+}
+
+.footer_middle a:hover {
+
+    color: #00d8ff;
+    transform: translateX(8px);
+
+}
+
+.footer_right {
+
+    flex: 1;
+}
+
+.footer_right p {
+
+    color: #d5d5d5;
+    font-size: 24px;
+    margin-bottom: 40px;
+
+}
+
+.footer_socials {
+
+    display: flex;
+    gap: 18px;
+}
+
+.footer_socials a {
+
+    width: 58px;
+    height: 58px;
+
+    border: 1px solid #00d8ff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    transition: .3s;
+}
+
+.footer_socials a:hover {
+
+    background: #00d8ff;
+    color: #071819;
+}
+
+.footer-bottom {
+
+    border-top: 1px solid #114248;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 28px 60px;
+
+    color: #8f989a;
+
+    font-size: 16px;
+
+}
+
+
+@media (max-width:900px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 2rem 1.25rem;
+    }
+
+    .footer_left h1 {
+        font-size: clamp(2.5rem, 8vw, 4rem);
+    }
+
+    .footer_middle a,
+    .footer_right p {
+        font-size: 1rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: .75rem;
+        text-align: center;
+        padding: 1rem 1.25rem;
+    }
+}

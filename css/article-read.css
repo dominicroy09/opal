@@ -1,0 +1,948 @@
+body {
+    margin: 10px;
+}
+
+@media (min-width:768px) {
+    body {
+        margin: 20px;
+    }
+}
+
+@media (min-width:1440px) {
+    body {
+        margin: 30px;
+    }
+}
+
+
+/*.................header section styling ..........................*/
+/*................................header top section styling .............................*/
+/*................................header section styling ...............................*/
+
+.top-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 5px ;
+    z-index: 1001;
+    background-color: white;
+}
+.header-top-text{
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px;
+}
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 70px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: relative;
+    z-index: 1000;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: #111;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* NAVIGATION */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #888;
+}
+
+/* SOCIAL ICONS */
+
+.social-links {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+}
+
+.social-links a {
+    color: #111;
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #888;
+}
+
+/* TOGGLE BUTTON */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: #111;
+    font-size: 25px;
+    cursor: pointer;
+   
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+        min-height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+
+        width: min(75%, 350px);
+        height: 100vh;
+
+        background: #fff;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.08);
+
+        /* Hidden position */
+        transform: translateX(100%);
+        visibility: hidden;
+        transition:
+            transform 0.5s ease,
+            visibility 0.5s ease;
+    }
+
+    /* OPEN MENU */
+
+    .nav-menu.active {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nav-links a {
+        font-size: 21px;
+    }
+
+    .social-links {
+        gap: 28px;
+    }
+
+    .social-links a {
+        font-size: 23px;
+    }
+}
+
+
+.header-middle-text {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px;
+    font-size: 3rem;
+    width: 100%;
+}
+
+/*..................responsiveness..................*/
+@media (min-width:375px) {
+    .header-middle-text {
+        font-size: 3.5rem;
+    }
+}
+
+@media (min-width:425px) {
+    .header-middle-text {
+        font-size: 4rem;
+    }
+}
+
+@media (min-width:560px) {
+    .header-middle-text {
+        font-size: 6rem;
+    }
+}
+
+@media (min-width:768px) {
+    .header-middle-text {
+        font-size: 8rem;
+    }
+}
+
+@media (min-width:1024px) {
+    .header-middle-text {
+        font-size: 10rem;
+    }
+}
+
+@media (min-width:1440px) {
+    .header-middle-text {
+        font-size: 14rem;
+    }
+}
+
+
+/*.................................header middle section styling ...........................*/
+
+.header-middle h1 {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.header-middle-content {
+    width: 100%;
+}
+
+.header-lar-disabled {
+    display: block;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-middle-para {
+    margin-bottom: 0px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+
+.header-info-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.header-info-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-info-content h2 {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+.header-info-content p {
+    font-size: 0.7rem;
+    text-transform: capitalize;
+    margin: 0px 5px;
+}
+
+
+.header-info-left button {
+    padding: .75rem 1.25rem;
+    border-radius: 999px;
+    font-size: .95rem;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+    width: 100%;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.header-info-left button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, .18);
+}
+
+
+.header-info-lar-enabled {
+    display: none;
+}
+
+.header-small-disabled {
+    display: none;
+}
+
+
+.header-bottom{
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.header-bottom h1{
+    margin: 10px 0px;
+}
+@media (min-width:725px){
+    .header-bottom{
+        font-size: 2rem;
+    }
+}
+@media (min-width:1225px){
+    .header-bottom{
+        font-size: 3rem;
+    }
+}
+
+
+
+/*.....................................main section styling ...................................*/
+
+main {
+    margin-bottom: 50px;
+}
+
+.main-top {
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+.main-left {
+    display: none;
+}
+
+.latest-post h1 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    margin-left: 10px;
+}
+
+.post-card {
+    cursor: pointer;
+}
+
+.card {
+    width: 200px;
+    padding: 30px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-top img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.card-top h1 {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    margin: 0px;
+    margin-left: 10px;
+}
+
+.card-bottom-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.card-bottom-content h2 {
+    text-transform: capitalize;
+    font-size: 1rem;
+    margin: 0px;
+}
+
+.card-bottom-content p {
+    margin: 0px;
+}
+
+.left-socials {
+    display: flex;
+    gap: 1rem;
+}
+
+.main-right h3 {
+    margin: 5px;
+    text-transform: capitalize;
+    align-items: center;
+    text-align: justify;
+}
+
+.main-right p {
+    margin: 5px;
+    align-items: center;
+    text-align: justify;
+}
+
+.main-right-mid {
+    display: flex;
+    margin: 5px;
+}
+
+.main-right-mid h1 {
+    margin: 0px;
+}
+
+.main-right-mid p {
+    margin: 0px;
+}
+
+/*.....................responsiveness................................*/
+@media (min-width:425px) {
+    main {
+        width: 80%;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (min-width:768px) {
+    main {
+        display: flex;
+        gap: 1rem;
+        justify-content: space-between;
+    }
+
+    .main-left {
+        display: block;
+    }
+
+    .latest-post h1 {
+        font-size: 2.5rem;
+    }
+}
+
+
+/*..................footer section styling ..................*/
+
+footer {
+
+    width: 100%;
+    background: #000000;
+    border: 1px solid #0d5964;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.footer-container {
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 70px 60px;
+
+    gap: 100px;
+
+}
+
+.footer_left img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer_left {
+    flex: 2;
+}
+
+.footer_left span {
+    margin-bottom: 30px;
+}
+
+.footer-left-top {
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+
+    color: rgb(202, 168, 255);
+    font-size: 20px;
+    display: block;
+    margin-left: 5px;
+}
+
+.footer_left h1 {
+    margin: 0px;
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+    line-height: 1.15;
+
+}
+
+.footer_middle {
+
+    flex: 1;
+}
+
+.footer_middle h3,
+.footer_right h3 {
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0px;
+    margin-bottom: 15px;
+}
+
+.footer_middle a {
+
+    display: block;
+
+    text-decoration: none;
+
+    color: #d5d5d5;
+
+    margin-bottom: 20px;
+
+    font-size: 24px;
+
+    transition: .3s;
+}
+
+.footer_middle a:hover {
+
+    color: #00d8ff;
+    transform: translateX(8px);
+
+}
+
+.footer_right {
+
+    flex: 1;
+}
+
+.footer_right p {
+
+    color: #d5d5d5;
+    font-size: 24px;
+    margin-bottom: 40px;
+
+}
+
+.footer_socials {
+
+    display: flex;
+    gap: 18px;
+}
+
+.footer_socials a {
+
+    width: 58px;
+    height: 58px;
+
+    border: 1px solid #00d8ff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    transition: .3s;
+}
+
+.footer_socials a:hover {
+
+    background: #00d8ff;
+    color: #071819;
+}
+
+.footer-bottom {
+
+    border-top: 1px solid #114248;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 28px 60px;
+
+    color: #8f989a;
+
+    font-size: 16px;
+
+}
+
+/*...............................card section styling.................................*/
+
+.latest-post-link{
+    text-decoration: none;
+    color: #000;
+}
+
+.post-cards {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    gap: 2rem;
+}
+
+.post-card {
+    width: 250px;
+    border: 1px solid black;
+    padding: 15px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-card-top p {
+    margin: 0px;
+    text-transform: capitalize;
+}
+
+.post-card-top button {
+    padding: .55rem 1.25rem;
+    border-radius: 999px;
+    font-size: .35rem;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+    text-transform: uppercase;
+}
+
+.post-card img {
+    width: 100%;
+    height: 300px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+@media (min-width:1020px) {
+    .post-card img{
+        height: 500px;
+    }
+}
+.post-card h1 {
+    text-transform: uppercase;
+    margin: 0px;
+    font-size: 1.4rem;
+    
+}
+
+.post-card p {
+    margin: 0px;
+    font-size: 0.6rem;
+}
+
+.post-card-bottom {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.post-card-bottom b {
+    text-transform: capitalize;
+}
+
+
+@media (min-width:508px) {
+    .post-card {
+        width: 200px;
+    }
+}
+
+@media (min-width:1024px) {
+    .post-card {
+        width: 250px;
+    }
+}
+
+@media (min-width:1440px) {
+    .post-card {
+        width: 400px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.................................. footer responsiveness......................................*/
+
+@media (max-width:900px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 2rem 1.25rem;
+    }
+
+    .footer_left h1 {
+        font-size: clamp(2.5rem, 8vw, 4rem);
+    }
+
+    .footer_middle a,
+    .footer_right p {
+        font-size: 1rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: .75rem;
+        text-align: center;
+        padding: 1rem 1.25rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+/*.......................extra classes......................*/
+
+.pisschrist {
+    height: 500px;
+}
+
+.luigimangione {
+    height: 400px;
+}
+
+@media (min-width:768px) {
+    .luigimangione {
+        height: 600px;
+    }
+}
+
+@media (min-width:1400px) {
+    .luigimangione {
+        height: 700px;
+    }
+}
+
+.video-luigi {
+    border: 1px dotted black;
+    padding: 0px;
+    margin: 0px;
+}
+
+.video-luigi h2 {
+    opacity: 0.5;
+    text-transform: uppercase;
+    font-size: 0.5rem;
+    text-align: center;
+}
+
+.video-luigi p {
+    opacity: 0.7;
+}
+
+.luigi-video {
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+
+.luigi-bryan {
+    width: 100%;
+    height: 300px;
+}
+
+/*....................d4vd styling......................*/
+
+.d4vd-fam-img {
+    width: 100%;
+    height: 200px;
+}
+
+@media (min-width:540px) {
+    .d4vd-fam-img {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+@media (min-width:1200px) {
+    .d4vd-fam-img {
+        width: 100%;
+        height: 400px;
+    }
+}
+
+@media (min-width:1440px) {
+    .d4vd-fam-img {
+        width: 100%;
+        height: 500px;
+    }
+}
+
+.d4vd-vid-container {
+    margin: 10px 0px;
+
+}
+
+.d4vd-vid {
+    width: 100%;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+
+.d4vd-vid-container h2 {
+    border: 1px dotted black;
+    margin: 0px;
+    opacity: 0.5;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 0.5rem;
+}
+
+h4 {
+    text-transform: uppercase;
+}
+
+.d4vd-aud-img {
+    width: 100%;
+    height: 200px;
+
+}
+
+.d4vd-aud {
+    width: 100%;
+    background-color: #ffebebe1;
+}
+
+.d4vd-celes-img {
+    width: 100%;
+    position: relative;
+}
+
+.celes-candle-background {
+    width: 100%;
+}
+
+.candle {
+    width: 100%;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 200px;
+}
+
+
+
+
+.veiled-vid {
+    width: 100%;
+    margin: 10px 0px;
+}
+
+.veiled-img {
+    width: 100%;
+}
+
+
+.dostoyevsky-img {
+    width: 100%;
+    margin: 10px 0px;
+    height: 200px;
+}
+
+@media (min-width:440px) {
+    .dostoyevsky-img {
+        height: 300px;
+    }
+}
+
+@media (min-width:680px) {
+    .dostoyevsky-img {
+        height: 400px;
+    }
+}
+
+@media (min-width:1024px) {
+    .dostoyevsky-img {
+        height: 500px;
+    }
+}
+
+.crime-and-punishment {
+    opacity: 0.5;
+}
+
+
+.bentov-img {
+    width: 100%;
+    height: 70vh;
+}
+
+.bentov-vid {
+    width: 100%;
+}

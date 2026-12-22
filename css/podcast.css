@@ -1,0 +1,731 @@
+body {
+    margin: 10px;
+}
+
+@media (min-width:1024px) {
+    body {
+        margin: 20px;
+    }
+}
+
+.hala {
+    width: 80%;
+}
+
+/*.................header section styling ..........................*/
+
+/*.................header section styling ..........................*/
+/*................................header top section styling .............................*/
+/*................................header section styling ...............................*/
+
+header{
+    z-index: 1;
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 5px;
+    z-index: 1001;
+    background-color: white;
+}
+
+.header-top-text {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 70px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: relative;
+    z-index: 1000;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: #111;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* NAVIGATION */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #888;
+}
+
+/* SOCIAL ICONS */
+
+.social-links {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+}
+
+.social-links a {
+    color: #111;
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #888;
+}
+
+/* TOGGLE BUTTON */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: #111;
+    font-size: 25px;
+    cursor: pointer;
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+        min-height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+
+        width: min(75%, 350px);
+        height: 100vh;
+
+        background: #fff;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.08);
+
+        /* Hidden position */
+        transform: translateX(100%);
+        visibility: hidden;
+        transition:
+            transform 0.5s ease,
+            visibility 0.5s ease;
+    }
+
+    /* OPEN MENU */
+
+    .nav-menu.active {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nav-links a {
+        font-size: 21px;
+    }
+
+    .social-links {
+        gap: 28px;
+    }
+
+    .social-links a {
+        font-size: 23px;
+    }
+}
+
+
+.header-middle-text {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px;
+    font-size: 3rem;
+    width: 100%;
+}
+
+/*..................responsiveness..................*/
+@media (min-width:375px) {
+    .header-middle-text {
+        font-size: 3.5rem;
+    }
+}
+
+@media (min-width:425px) {
+    .header-middle-text {
+        font-size: 4rem;
+    }
+}
+
+@media (min-width:560px) {
+    .header-middle-text {
+        font-size: 6rem;
+    }
+}
+
+@media (min-width:768px) {
+    .header-middle-text {
+        font-size: 8rem;
+    }
+}
+
+@media (min-width:1024px) {
+    .header-middle-text {
+        font-size: 10rem;
+    }
+}
+
+@media (min-width:1440px) {
+    .header-middle-text {
+        font-size: 14rem;
+    }
+}
+
+.header-bottom h1{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0px;
+}
+@media (min-width:375px) {
+    .header-bottom h1 {
+        font-size: 4rem;
+    }
+}
+
+@media (min-width:425px) {
+    .header-bottom h1 {
+        font-size: 4.5rem;
+    }
+}
+
+@media (min-width:640px) {
+    .header-bottom h1 {
+        font-size: 6rem;
+    }
+}
+
+@media (min-width:768px) {
+    .header-bottom h1 {
+        font-size: 8rem;
+    }
+}
+
+@media (min-width:1024px) {
+    .header-bottom h1 {
+        font-size: 10rem;
+    }
+}
+
+@media (min-width:1300px) {
+    .header-bottom h1 {
+        font-size: 12rem;
+    }
+}
+
+@media (min-width:1440px) {
+    .header-bottom h1 {
+        font-size: 15rem;
+    }
+}
+
+
+/*.................................main section styling .........................
+/* Podcast listing page */
+
+
+/*......................................podcasts section styling ...........................*/
+.podcasts {
+    text-transform: uppercase;
+    margin: 10px;
+}
+
+.podcast a {
+    text-decoration: none;
+}
+
+@media (max-width:600px) {
+    .podcasts {
+        margin-top: 30px;
+    }
+}
+
+@media (min-width:768px) {
+    .podcasts {
+        margin-left: 20px;
+        font-size: 3rem;
+    }
+}
+
+@media (min-width:1440px) {
+    .podcasts {
+        margin-left: 20px;
+        font-size: 4rem;
+    }
+}
+
+.pod-card {
+    margin: 10px;
+    animation: scroller linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+}
+
+.podcast a {
+    text-decoration: none;
+    color: black;
+}
+
+.pod-card-image {
+    position: relative;
+    z-index: -1;
+}
+
+.pod-card-image img {
+    width: 100%;
+
+}
+
+.pod-overlay-top {
+
+    position: absolute;
+    top: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    padding: 1rem;
+
+}
+
+.pod-card-brand {
+    font-size: 2rem;
+    margin: 0px;
+    color: #f9f9f9;
+}
+
+.pod-overlay-top p {
+    margin: 0px;
+    color: rgb(254, 254, 254);
+}
+
+.pod-overlay-bottom {
+    position: absolute;
+    bottom: 0px;
+    padding: 1rem;
+    color: rgb(232, 222, 222);
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    align-items: center;
+}
+
+.pod-overlay-bottom .pod-arrow {
+    border: none;
+    background: transparent;
+    color: rgb(255, 253, 253);
+    transform: rotate(50deg);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.pod-overlay-bottom .pod-arrow:hover {
+    color: #5237ff;
+    transform: rotate(0deg);
+
+}
+
+.pod-card-heading {
+    text-align: center;
+    font-size: 1rem;
+    text-transform: uppercase;
+    flex: 1;
+
+}
+
+.pod-card-right {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pod-card-right-content {
+    display: flex;
+    align-items: center;
+}
+
+.pod-card-right-content h2 {
+    font-size: 0.8rem;
+    text-transform: capitalize;
+}
+
+.pod-card-right-content p {
+    font-size: 0.8rem;
+    margin-left: 10px;
+}
+
+.pod-card-arrow {
+    font-size: 0.8rem;
+    margin-left: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+}
+
+.pod-card-arrow:hover {
+    color: rgb(183, 105, 255);
+    font-size: 2.5rem;
+}
+
+
+.load-more {
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+/*...................responsive querry ..........................*/
+
+@media (min-width:600px) {
+    .pod-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 20px;
+    }
+
+    .pod-card-sn {
+        font-size: 0.5rem;
+        margin: 10px;
+    }
+
+    .pod-card-image img {
+        width: 100px;
+    }
+
+    .pod-overlay-top {
+        padding: 5px;
+    }
+
+    .pod-overlay-top h1 {
+        font-size: 1.2rem;
+    }
+
+    .pod-overlay-top p {
+        font-size: 0.6rem;
+    }
+
+    .pod-overlay-bottom {
+        padding: 5px;
+        margin: 0px;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .pod-overlay-bottom .pod-arrow {
+        font-size: 1rem;
+    }
+
+    .pod-card-heading {
+        font-size: 1.2rem;
+        margin-left: 10px;
+        text-align: start;
+    }
+
+    .pod-card-right {
+        width: auto;
+    }
+
+    .pod-card-right h2 {
+        margin-left: 5px;
+    }
+
+}
+
+@media (min-width:768px) {
+    .pod-card-right-content h2 {
+        font-size: 1rem;
+        margin-left: 20px;
+    }
+
+    .pod-card-arrow {
+        font-size: 2rem;
+    }
+
+    .pod-card-image img {
+        width: 150px;
+    }
+}
+
+@media (min-width:1024px) {
+    .pod-card-heading {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width:1250px) {
+    .pod-card-right-content h2 {
+        font-size: 1.2rem;
+        margin-left: 40px;
+    }
+
+    .pod-card-right-content p {
+        font-size: 1.2rem;
+        margin-left: 20px;
+    }
+}
+
+
+
+/*..................footer section styling ..................*/
+
+footer {
+
+    width: 100%;
+    background: #000000;
+    border: 1px solid #0d5964;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.footer-container {
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 70px 60px;
+
+    gap: 100px;
+
+}
+
+.footer_left img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer_left {
+    flex: 2;
+}
+
+.footer_left span {
+    margin-bottom: 30px;
+}
+
+.footer-left-top {
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+
+    color: rgb(202, 168, 255);
+    font-size: 20px;
+    display: block;
+    margin-left: 5px;
+}
+
+.footer_left h1 {
+    margin: 0px;
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+    line-height: 1.15;
+
+}
+
+.footer_middle {
+
+    flex: 1;
+}
+
+.footer_middle h3,
+.footer_right h3 {
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0px;
+    margin-bottom: 15px;
+}
+
+.footer_middle a {
+
+    display: block;
+
+    text-decoration: none;
+
+    color: #d5d5d5;
+
+    margin-bottom: 20px;
+
+    font-size: 24px;
+
+    transition: .3s;
+}
+
+.footer_middle a:hover {
+
+    color: #00d8ff;
+    transform: translateX(8px);
+
+}
+
+.footer_right {
+
+    flex: 1;
+}
+
+.footer_right p {
+
+    color: #d5d5d5;
+    font-size: 24px;
+    margin-bottom: 40px;
+
+}
+
+.footer_socials {
+
+    display: flex;
+    gap: 18px;
+}
+
+.footer_socials a {
+
+    width: 58px;
+    height: 58px;
+
+    border: 1px solid #00d8ff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    transition: .3s;
+}
+
+.footer_socials a:hover {
+
+    background: #00d8ff;
+    color: #071819;
+}
+
+.footer-bottom {
+
+    border-top: 1px solid #114248;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 28px 60px;
+
+    color: #8f989a;
+
+    font-size: 16px;
+
+}
+
+
+@media (max-width:900px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 2.5rem;
+        padding: 2rem 1.25rem;
+    }
+
+    .footer_left h1 {
+        font-size: clamp(2.5rem, 8vw, 4rem);
+    }
+
+    .footer_middle a,
+    .footer_right p {
+        font-size: 1rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: .75rem;
+        text-align: center;
+        padding: 1rem 1.25rem;
+    }
+}
+
+
+
+
+
+
+
+/* added code for card reponsiveness....*/
