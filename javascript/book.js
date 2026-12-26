@@ -20,9 +20,7 @@ bookReadButtons.forEach(function (button) {
             return;
         }
 
-       bookPdfViewer.src =
-    "https://docs.google.com/gview?embedded=1&url=" +
-    encodeURIComponent(pdfFile);
+        bookPdfViewer.src = pdfFile;
 
         bookPdfModal.classList.add("active");
 
