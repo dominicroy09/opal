@@ -162,7 +162,7 @@ const episodes = {
     audio: "https://pub-6965ea5f81e945c4b259c2792b79a115.r2.dev/audio/bedtime-astronomy/Bedtime%20Astronomy-21-The%20Devil%20Comet%2012P_Pons-Brooks.mp3",
     sections: [
       {
-        typeof: "p", text: "There are few sights in the night sky as captivating as a comet. These icy wanderers travel through the vast darkness of space, carrying with them traces of the early solar system. Some remain distant and faint, while others make spectacular appearances, capturing the attention of astronomers and curious skywatchers alike. Among them is Comet 12P/Pons-Brooks, famously known as the Devil Comet.With its unpredictable bursts of brightness, unusual appearance, and fascinating history, this celestial visitor offers more than just a beautiful sight.It provides an opportunity to understand the mysterious behaviour of comets and the ancient materials preserved within them."
+        type: "p", text: "There are few sights in the night sky as captivating as a comet. These icy wanderers travel through the vast darkness of space, carrying with them traces of the early solar system. Some remain distant and faint, while others make spectacular appearances, capturing the attention of astronomers and curious skywatchers alike. Among them is Comet 12P/Pons-Brooks, famously known as the Devil Comet.With its unpredictable bursts of brightness, unusual appearance, and fascinating history, this celestial visitor offers more than just a beautiful sight.It provides an opportunity to understand the mysterious behaviour of comets and the ancient materials preserved within them."
 
       },
       {
