@@ -1,13 +1,12 @@
 const params = new URLSearchParams(window.location.search);
 const episodeId = Number(params.get("id"));
-const episode = episodes.find((item) => item.id === episodeId);
-
+const episode = episodes[String(episodeId)];
 const title = document.getElementById("episode-title");
 const number = document.getElementById("episode-number");
 const image = document.getElementById("episode-image");
 const audio = document.getElementById("episode-audio");
 const content = document.getElementById("episode-content");
-const error = document.getElementById("episode-error");
+const error = document.getElementById("not-found");
 
 if (episode) {
   document.title = `Opal | ${episode.title}`;
@@ -16,7 +15,7 @@ if (episode) {
   image.src = episode.image;
   image.alt = episode.title;
   audio.src = episode.audio;
-
+  audio.load();
   // contentHtml contains the article markup entered in data.js.
   content.innerHTML = episode.contentHtml || `<p>${episode.description || ""}</p>`;
 } else {
