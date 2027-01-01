@@ -348,15 +348,21 @@ body {
 
 /* =========================pdf viewer========================= */
 
+/* ================= PDF VIEWER MODAL ================= */
 
 .pdf-modal {
     position: fixed;
     inset: 0;
 
     display: none;
+    align-items: center;
+    justify-content: center;
 
     width: 100%;
     height: 100%;
+
+    padding: 30px;
+    box-sizing: border-box;
 
     background: rgba(5, 10, 20, 0.92);
 
@@ -364,13 +370,6 @@ body {
     -webkit-backdrop-filter: blur(8px);
 
     z-index: 999999;
-
-    padding: 30px;
-
-    box-sizing: border-box;
-
-    align-items: center;
-    justify-content: center;
 
     opacity: 0;
     transition: opacity 0.3s ease;
@@ -382,13 +381,13 @@ body {
 }
 
 
-/*............................. PDF BOX ..............................*/
+/* PDF CONTAINER */
 
 .pdf-container {
     position: relative;
 
     width: min(1100px, 95vw);
-    height: min(90vh, 900px);
+    height: 90vh;
 
     background: #181818;
 
@@ -396,33 +395,66 @@ body {
 
     overflow: hidden;
 
-    box-shadow:
-        0 25px 80px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
 
-    transform: scale(0.95);
-    transition: transform 0.3s ease;
-}
-
-.pdf-modal.active .pdf-container {
-    transform: scale(1);
+    display: flex;
+    flex-direction: column;
 }
 
 
-/* .....................................PDF..................................... */
+/* PDF SCROLL AREA */
 
-.pdf-viewer {
-    display: block;
-
+.pdf-pages {
     width: 100%;
     height: 100%;
 
-    border: none;
+    padding: 65px 12px 25px;
+    box-sizing: border-box;
 
-    background: #fff;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background: #242424;
+
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
 }
 
 
-/*.......................... CLOSE BUTTON .........................................*/
+/* INDIVIDUAL PDF PAGE */
+
+.pdf-page {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0 auto 18px;
+
+    background: white;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+
+/* LOADING MESSAGE */
+
+.pdf-loading {
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 15px;
+}
+
+.pdf-error {
+    color: #ff7777;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* CLOSE BUTTON */
 
 .close-btn {
     position: absolute;
@@ -440,42 +472,43 @@ body {
     border: none;
     border-radius: 50%;
 
-    background: rgba(0, 0, 0, 0.7);
-
+    background: rgba(0, 0, 0, 0.85);
     color: white;
 
     font-size: 28px;
-    line-height: 1;
 
     cursor: pointer;
 
-    z-index: 10;
-
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    z-index: 20;
 }
 
 .close-btn:hover {
-    background: rgba(255, 255, 255, 0.2);
-
-    transform: rotate(90deg);
+    background: #444;
 }
 
 
-/* =========================   MOBILE    view========================= */
+/* ================= MOBILE ================= */
 
 @media (max-width: 600px) {
 
     .pdf-modal {
-        padding: 10px;
+        padding: 8px;
     }
 
     .pdf-container {
         width: 100%;
-        height: 95vh;
+        height: 96vh;
+        height: 96dvh;
 
         border-radius: 8px;
+    }
+
+    .pdf-pages {
+        padding: 60px 5px 15px;
+    }
+
+    .pdf-page {
+        margin-bottom: 12px;
     }
 
     .close-btn {
@@ -487,6 +520,7 @@ body {
 
         font-size: 24px;
     }
+
 }
 
 .load10bulk {
